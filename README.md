@@ -1,6 +1,8 @@
 # Ollama Claude Launcher
 
-An Antigravity-inspired visual chat workspace for **Claude Code CLI + Ollama** (cloud and local models) inside Visual Studio Code — cross-platform for **Windows, macOS, and Linux***.
+An Antigravity-inspired visual chat workspace for **Claude Code CLI + Ollama** (cloud and local models) inside Visual Studio Code — cross-platform for **Windows, macOS, and Linux**.
+
+![Ollama Claude Launcher in VS Code](screenshot.png)
 
 ## Features
 
@@ -113,7 +115,6 @@ All settings can be configured in VS Code (`Settings` → search `ollamaClaude`)
 - **`claude: command not found`**: Ensure Claude Code CLI is installed and its folder is on your system `PATH`, or set the full path in `ollamaClaude.claudeCommand`.
 - **Flatpak VS Code on Linux**: Leave `ollamaClaude.useFlatpakHostSpawn` set to `auto` so the extension automatically bridges to your host `claude` and `ollama` binaries.
 
-*) Tested only under Fedora
 ---
 
 ## License
